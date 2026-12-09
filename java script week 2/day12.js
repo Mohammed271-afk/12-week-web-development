@@ -6,37 +6,42 @@ const student ={
  const studentxt = JSON.stringify(student);
  console.log(studentxt);
 
- const studentps =JSON.parse(studentxt);
- console.log(studentps.name);
- console.log(studentps.age);
 
-const heading = document.getElementById("#info");
-    heading.textContent="I am learning Dom";
-    console.log(heading.textContent);
+const student = {
+    name: "Mohammed",
+    age: 22
+};
 
  const message = document.querySelecter("#title");
   message.textContent =" i am trying my best";
   console.log(message.Content)  ; 
 
+// JSON practice
+const studentText = JSON.stringify(student);
+console.log(studentText);
+
+const studentParsed = JSON.parse(studentText);
+console.log(studentParsed.name);
+console.log(studentParsed.age);
+
+// DOM practice
 const info = document.querySelector("#info");
 info.textContent = "I am learning JavaScript";
 
 const title = document.querySelector("#title");
 title.textContent = "DOM Practice";
 
-const heading1 = document.querySelector(".student");
-heading1.textContent = "My name is Mohammed";
+const heading = document.querySelector(".student");
+heading.textContent = "My name is Mohammed";
 
-const paragraph1 = document.querySelector(".course");
-paragraph1.textContent = "I am learning Web Development";
-
-console.log(info.textContent);
-console.log(title.textContent);
-console.log(heading1.textContent);
-console.log(paragraph1.textContent);
+const paragraph = document.querySelector(".course");
+paragraph.textContent = "I am learning Web Development";
 
 const skills = document.querySelectorAll(".skill");
-
 skills.forEach(function(skill) {
     skill.textContent += " — I am improving!";
 });
+console.log(info.textContent);
+console.log(title.textContent);
+console.log(heading.textContent);
+console.log(paragraph.textContent);
