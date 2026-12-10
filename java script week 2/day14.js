@@ -30,6 +30,7 @@ let display=document.getElementById("count");
 let inc = document.getElementById("increase");
 let res = document.getElementById("reset");
 let changes =document.getElementById("change");
+document.body.style.backgroundColor="lightyellow";
 
 changes.addEventListener("click",function(){
 message.textContent=("i am ready for day 15!");
